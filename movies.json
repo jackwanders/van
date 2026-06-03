@@ -5,14 +5,17 @@
       "label": "Drive A",
       "hint": "Blue tag",
       "movies": [
-        "Cars",
-        "Despicable Me",
-        "Frozen",
-        "Kung Fu Panda",
-        "The Lego Movie",
-        "Moana",
-        "Sonic the Hedgehog",
-        "Toy Story"
+        "Hotel Transylvania",
+        "Hotel Transylvania 3",
+        "Hotel Transylvania 4",
+        "Jumanji: Welcome to the Jungle",
+        "Jumanji: The Next Level",
+        "Mean Girls",
+        "Spider-Man: Into the Spider-Verse",
+        "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+        "The Super Mario Bros. Movie",
+        "Wicked"
+
       ]
     },
     "b": {
